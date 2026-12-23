@@ -1,0 +1,56 @@
+{
+    "service_name": "Scholarship Application Assistant",
+    "description": "Voice-first assistant for scholarship service navigation",
+    "information_pack": {
+        "status": "not_available",
+        "source": null
+    },
+    "citizen_information": {
+        "student_name": "Rahul Sharma",
+        "course": "B.Tech",
+        "college_name": "NIT Raipur",
+        "academic_year": "second year",
+        "state": "Chhattisgarh",
+        "scholarship_name": null
+    },
+    "missing_information": [],
+    "document_checklist": [],
+    "service_pathway": null,
+    "application_status": "basic_profile_collected_pending_approved_pack",
+    "conversation_history": [
+        {
+            "role": "user",
+            "message": "I want scholarship. I am a B.Tech second year student."
+        },
+        {
+            "role": "assistant",
+            "message": "Which college are you studying in?"
+        },
+        {
+            "role": "user",
+            "message": "NIT Raipur"
+        },
+        {
+            "role": "assistant",
+            "message": "In which state is your college located?"
+        },
+        {
+            "role": "user",
+            "message": "Chhattisgarh"
+        },
+        {
+            "role": "assistant",
+            "message": "Thank you! I have collected your basic student profile. Your eligibility and official document requirements cannot be confirmed yet because the organiser-approved information pack is not available."
+        },
+        {
+            "role": "user",
+            "message": "I want to apply for scholarship I am a BTech 2nd year student"
+        },
+        {
+            "role": "assistant",
+            "message": "Thank you! I have collected your basic student profile. Your eligibility and official document requirements cannot be confirmed yet because the organiser-approved information pack is not available."
+        }
+    ],
+    "pending_field": null,
+    "profile_fields_pending": []
+}

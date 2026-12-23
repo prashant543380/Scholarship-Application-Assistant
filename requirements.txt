@@ -1,0 +1,9 @@
+streamlit
+python-dotenv
+pypdf
+streamlit
+python-dotenv
+pypdf
+streamlit-mic-recorder
+gTTS
+openai

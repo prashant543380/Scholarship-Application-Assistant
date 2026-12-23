@@ -1,0 +1,20 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# API keys and secrets
+.env
+.env.*
+
+# Python caches
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+
+# Temporary files
+*.tmp
+
+outputs/

@@ -1,4 +1,5 @@
-
+from pathlib import Path
+from fastapi.staticfiles import StaticFiles
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
@@ -35,11 +36,11 @@ class ChatRequest(BaseModel):
     language: str = "English"
 
 
-@app.get("/")
-def home():
+@app.get("/health")
+def health():
     return {
         "status": "running",
-        "message": "Scholarship Assistant API is ready!"
+        "message": "ScholarAI API is ready!"
     }
 
 
@@ -87,3 +88,15 @@ def reset():
         "status": "success",
         "message": "Conversation reset successfully."
     }
+
+BASE_DIR = Path(__file__).resolve().parent
+FRONTEND_DIR = BASE_DIR / "frontend"
+
+app.mount(
+    "/",
+    StaticFiles(
+        directory=str(FRONTEND_DIR),
+        html=True
+    ),
+    name="frontend"
+)

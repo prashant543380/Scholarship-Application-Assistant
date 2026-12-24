@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#0b0d12">
+    <meta name="description" content="ScholarAI - Your personal scholarship application assistant.">
+
+    <title>ScholarAI | Scholarship Assistant</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Professional Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Lucide Professional Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <!-- BRAND -->
+            <div class="brand">
+
+                <div class="brand-icon">
+                    <i data-lucide="graduation-cap"></i>
+                </div>
+
+                <span>ScholarAI</span>
+
+            </div>
+
+
+            <!-- NEW CHAT -->
+            <button class="new-chat" id="newChat">
+
+                <i data-lucide="plus"></i>
+
+                <span>New Conversation</span>
+
+            </button>
+
+
+            <!-- NAVIGATION -->
+            <div class="sidebar-section">
+
+                <p class="section-label">WORKSPACE</p>
+
+                <button class="nav-item active">
+
+                    <i data-lucide="message-square"></i>
+
+                    <span>AI Assistant</span>
+
+                </button>
+
+
+                <button class="nav-item">
+
+                    <i data-lucide="user-round"></i>
+
+                    <span>Student Profile</span>
+
+                </button>
+
+
+                <button class="nav-item">
+
+                    <i data-lucide="folder-open"></i>
+
+                    <span>Documents</span>
+
+                </button>
+
+
+                <button class="nav-item">
+
+                    <i data-lucide="clipboard-list"></i>
+
+                    <span>Application Summary</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- USER PROFILE -->
+            <div class="sidebar-bottom">
+
+                <div class="user-avatar">P</div>
+
+                <div class="user-details">
+
+                    <strong>Student Workspace</strong>
+
+                    <small>Scholarship Journey</small>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <div>
+
+                    <p class="breadcrumb">
+                        WORKSPACE / AI ASSISTANT
+                    </p>
+
+                    <h2>Scholarship Assistant</h2>
+
+                </div>
+
+
+                <!-- LANGUAGE SELECTOR -->
+                <div class="language-wrapper">
+
+                    <i data-lucide="languages"></i>
+
+                    <select id="languageSelect" aria-label="Select language">
+
+                        <option value="English">English</option>
+
+                        <option value="Hindi">हिन्दी</option>
+
+                    </select>
+
+                </div>
+
+            </header>
+
+
+
+            <!-- CHAT AREA -->
+            <section class="chat-area" id="chatArea">
+
+
+                <!-- WELCOME SCREEN -->
+                <div class="welcome-section" id="welcomeSection">
+
+
+                    <div class="welcome-icon">
+
+                        <i data-lucide="graduation-cap"></i>
+
+                    </div>
+
+
+                    <p class="eyebrow">
+                        YOUR AI-POWERED GUIDE
+                    </p>
+
+
+                    <h1>
+
+                        Your scholarship journey,
+
+                        <span>simplified.</span>
+
+                    </h1>
+
+
+                    <p class="welcome-description">
+
+                        Ask questions, understand requirements,
+                        and organize your scholarship application
+                        with your personal AI assistant.
+
+                    </p>
+
+
+
+                    <!-- SUGGESTIONS -->
+                    <div class="suggestion-grid">
+
+
+                        <button class="suggestion">
+
+                            <span class="suggestion-icon">
+                                <i data-lucide="compass"></i>
+                            </span>
+
+                            <strong>Find my pathway</strong>
+
+                            <small>
+                                Explore scholarship procedures
+                            </small>
+
+                        </button>
+
+
+
+                        <button class="suggestion">
+
+                            <span class="suggestion-icon">
+                                <i data-lucide="files"></i>
+                            </span>
+
+                            <strong>Document checklist</strong>
+
+                            <small>
+                                Understand required documents
+                            </small>
+
+                        </button>
+
+
+
+                        <button class="suggestion">
+
+                            <span class="suggestion-icon">
+                                <i data-lucide="user-check"></i>
+                            </span>
+
+                            <strong>Check my profile</strong>
+
+                            <small>
+                                Review missing information
+                            </small>
+
+                        </button>
+
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- CHAT MESSAGES -->
+                <div class="chat-messages" id="chatMessages">
+
+                    <!-- JavaScript displays messages here -->
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- MESSAGE INPUT -->
+            <footer class="chat-footer">
+
+
+                <div class="input-container">
+
+
+                    <textarea
+                        id="messageInput"
+                        placeholder="Ask anything about your scholarship journey..."
+                        rows="1"
+                        aria-label="Enter your message">
+                    </textarea>
+
+
+
+                    <div class="input-actions">
+
+
+                        <!-- VOICE INPUT -->
+                        <button
+                            id="micButton"
+                            title="Voice input"
+                            aria-label="Start voice input">
+
+                            <i data-lucide="mic"></i>
+
+                        </button>
+
+
+
+                        <!-- SEND MESSAGE -->
+                        <button
+                            id="sendButton"
+                            class="send-button"
+                            title="Send message"
+                            aria-label="Send message">
+
+                            <i data-lucide="arrow-up"></i>
+
+                        </button>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- DISCLAIMER -->
+                <p class="disclaimer">
+
+                    <i data-lucide="shield-check"></i>
+
+                    AI can make mistakes. Verify important
+                    information with approved official sources.
+
+                </p>
+
+
+            </footer>
+
+
+        </main>
+
+    </div>
+
+
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+
+
+    <!-- Existing JavaScript -->
+    <script src="script.js"></script>
+
+
+</body>
+</html>
